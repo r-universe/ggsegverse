@@ -35,6 +35,9 @@
 [submodule "ggsegBrainnetome"]
 	path = ggsegBrainnetome
 	url = https://github.com/ggsegverse/ggsegBrainnetome
+[submodule "ggsegBrainstem"]
+	path = ggsegBrainstem
+	url = https://github.com/ggsegverse/ggsegBrainstem
 [submodule "ggsegCIT168"]
 	path = ggsegCIT168
 	url = https://github.com/ggsegverse/ggsegCIT168
@@ -92,6 +95,9 @@
 [submodule "ggsegNspn500"]
 	path = ggsegNspn500
 	url = https://github.com/ggsegverse/ggsegNspn500
+[submodule "ggsegPandora"]
+	path = ggsegPandora
+	url = https://github.com/ggsegverse/ggsegPandora
 [submodule "ggsegPower"]
 	path = ggsegPower
 	url = https://github.com/ggsegverse/ggsegPower
