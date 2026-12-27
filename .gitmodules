@@ -22,7 +22,7 @@
 	url = https://github.com/ggsegverse/ggseg3d
 [submodule "ggsegAAL"]
 	path = ggsegAAL
-	url = https://github.com/ggsegverse/ggsegAal
+	url = https://github.com/lemaitreh/ggsegAal
 [submodule "ggsegAicha"]
 	path = ggsegAicha
 	url = https://github.com/ggsegverse/ggsegAicha
@@ -35,12 +35,18 @@
 [submodule "ggsegBrainnetome"]
 	path = ggsegBrainnetome
 	url = https://github.com/ggsegverse/ggsegBrainnetome
+[submodule "ggsegCIT168"]
+	path = ggsegCIT168
+	url = https://github.com/ggsegverse/ggsegCIT168
 [submodule "ggsegCerebellum"]
 	path = ggsegCerebellum
 	url = https://github.com/ggsegverse/ggsegCerebellum
 [submodule "ggsegChen"]
 	path = ggsegChen
 	url = https://github.com/ggsegverse/ggsegChen
+[submodule "ggsegCraddock"]
+	path = ggsegCraddock
+	url = https://github.com/ggsegverse/ggsegCraddock
 [submodule "ggsegFreeSurfer"]
 	path = ggsegFreeSurfer
 	url = https://github.com/ggsegverse/ggsegFreeSurfer
@@ -53,6 +59,9 @@
 [submodule "ggsegHO"]
 	path = ggsegHO
 	url = https://github.com/ggsegverse/ggsegHO
+[submodule "ggsegHammersmith"]
+	path = ggsegHammersmith
+	url = https://github.com/ggsegverse/ggsegHammersmith
 [submodule "ggsegHistorical"]
 	path = ggsegHistorical
 	url = https://github.com/ggsegverse/ggsegHistorical
@@ -62,15 +71,42 @@
 [submodule "ggsegJHU"]
 	path = ggsegJHU
 	url = https://github.com/ggsegverse/ggsegJHU
+[submodule "ggsegJulich"]
+	path = ggsegJulich
+	url = https://github.com/ggsegverse/ggsegJulich
+[submodule "ggsegKong"]
+	path = ggsegKong
+	url = https://github.com/ggsegverse/ggsegKong
+[submodule "ggsegMars"]
+	path = ggsegMars
+	url = https://github.com/ggsegverse/ggsegMars
+[submodule "ggsegMcalt"]
+	path = ggsegMcalt
+	url = https://github.com/ggsegverse/ggsegMcalt
+[submodule "ggsegMelbourne"]
+	path = ggsegMelbourne
+	url = https://github.com/ggsegverse/ggsegMelbourne
 [submodule "ggsegMiccai"]
 	path = ggsegMiccai
 	url = https://github.com/ggsegverse/ggsegMiccai
+[submodule "ggsegNspn500"]
+	path = ggsegNspn500
+	url = https://github.com/ggsegverse/ggsegNspn500
 [submodule "ggsegPower"]
 	path = ggsegPower
 	url = https://github.com/ggsegverse/ggsegPower
 [submodule "ggsegSchaefer"]
 	path = ggsegSchaefer
 	url = https://github.com/ggsegverse/ggsegSchaefer
+[submodule "ggsegShen"]
+	path = ggsegShen
+	url = https://github.com/ggsegverse/ggsegShen
+[submodule "ggsegThalamus"]
+	path = ggsegThalamus
+	url = https://github.com/ggsegverse/ggsegThalamus
+[submodule "ggsegYan"]
+	path = ggsegYan
+	url = https://github.com/ggsegverse/ggsegYan
 [submodule "ggsegYeo2011"]
 	path = ggsegYeo2011
 	url = https://github.com/ggsegverse/ggsegYeo2011
